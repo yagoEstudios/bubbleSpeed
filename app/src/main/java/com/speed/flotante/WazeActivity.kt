@@ -7,7 +7,7 @@ import android.os.Bundle
 import android.provider.Settings
 import android.widget.Toast
 
-/** Pantalla invisible que pone las burbujas y lanza Waze: desde su icono, o desde Maps Rápido con un link de destino. */
+/** Pantalla invisible que pone las burbujas y lanza Waze: desde su icono, o desde fastMaps con un link de destino. */
 class WazeActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
