@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Señal de límite -->
+    <path android:fillColor="#C8101E" android:pathData="M24,54a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M31,54a23,23 0,1 1,46 0a23,23 0,1 1,-46 0" />
+    <!-- Velocímetro -->
+    <path android:strokeColor="#191919" android:strokeWidth="4.5" android:strokeLineCap="round"
+        android:pathData="M41,63.5A15,15 0,1 1,67 63.5" />
+    <path android:strokeColor="#C8101E" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M54,57L61,48.5" />
+    <path android:fillColor="#191919" android:pathData="M50,57a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>
