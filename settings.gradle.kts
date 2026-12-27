@@ -11,5 +11,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "speed"
+rootProject.name = "bubbleSpeed"
 include(":app")

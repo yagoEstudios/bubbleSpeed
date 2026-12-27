@@ -16,7 +16,7 @@
     <application
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
-        android:label="Velocímetro flotante"
+        android:label="bubbleSpeed"
         android:theme="@android:style/Theme.DeviceDefault">
 
         <activity
@@ -33,7 +33,7 @@
             android:excludeFromRecents="true"
             android:exported="true"
             android:icon="@mipmap/ic_waze"
-            android:label="Waze + velocímetro"
+            android:label="Waze + bubbleSpeed"
             android:taskAffinity=""
             android:theme="@android:style/Theme.NoDisplay">
             <intent-filter>

@@ -13,7 +13,7 @@ class WazeActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         if (!hasLocation(this) || !Settings.canDrawOverlays(this)) {
-            Toast.makeText(this, "Abre Velocímetro flotante y da los permisos", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, "Abre bubbleSpeed y da los permisos", Toast.LENGTH_LONG).show()
         } else if (!OverlayService.running) {
             startForegroundService(Intent(this, OverlayService::class.java))
         }

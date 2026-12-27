@@ -175,7 +175,7 @@ class OverlayService : Service(), LocationListener, SharedPreferences.OnSharedPr
 
     private fun notification(): Notification {
         getSystemService(NotificationManager::class.java).createNotificationChannel(
-            NotificationChannel("overlay", "Velocímetro activo", NotificationManager.IMPORTANCE_LOW)
+            NotificationChannel("overlay", "bubbleSpeed activo", NotificationManager.IMPORTANCE_LOW)
         )
         val open = PendingIntent.getActivity(
             this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE
@@ -185,7 +185,7 @@ class OverlayService : Service(), LocationListener, SharedPreferences.OnSharedPr
         )
         return Notification.Builder(this, "overlay")
             .setSmallIcon(android.R.drawable.ic_menu_compass)
-            .setContentTitle("Velocímetro activo")
+            .setContentTitle("bubbleSpeed activo")
             .setContentIntent(open)
             .addAction(Notification.Action.Builder(null, "Parar", stop).build())
             .build()
